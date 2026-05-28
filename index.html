@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Paleta de colores */
+        :root{
+            --miceleste:#10beea;
+            --minaranja:#fda000;
+            --mirosado:#dd76be;
+            --miamarillo:#faed00;
+        }
+
+        .celeste{
+            background-color: var(--miceleste);
+        }
+
+        .naranja{
+            background-color: var(--minaranja);
+        }
+
+        .rosado{
+            background-color: var(--mirosado);
+        }
+
+        .cta-suscribete{
+            background-color: var(--miamarillo);
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <!-- ROW 1 -->
+        <div class="row celeste">
+            <div class="col-12">
+                <h1>HEADER</h1>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- ROW 2 -->
+         <!-- div.row>div.col-12>h2{HERO}+p{lore}+button{Suscríbete} -->
+        <div class="row naranja">
+            <div class="col-12">
+                <h2>HERO</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Hic repellat, suscipit recusandae sed magnam dolor, dolorum et magni animi veritatis itaque eligendi accusamus ut, voluptate eveniet at labore praesentium molestias!</p>
+                <button class="cta-suscribete">Suscríbete</button>
+            </div>
+        </div>
+
+        <!-- ROW 3 -->
+        <div class="row rosado">
+            <div class="col-12">
+                <h2>PRINCIPALES PRODUCTOS</h2>
+            </div>
+            <div class="col-3">
+                <h3>Producto 1</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veritatis et nihil quos, ducimus delectus, provident repellat error recusandae ullam esse quasi sequi pariatur minima voluptatibus quibusdam optio. Commodi, odio dolorem!</p>
+            </div>
+            <div class="col-3">
+                <h3>Producto 2</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veritatis et nihil quos, ducimus delectus, provident repellat error recusandae ullam esse quasi sequi pariatur minima voluptatibus quibusdam optio. Commodi, odio dolorem!</p>
+            </div>
+            <div class="col-3">
+                <h3>Producto 3</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veritatis et nihil quos, ducimus delectus, provident repellat error recusandae ullam esse quasi sequi pariatur minima voluptatibus quibusdam optio. Commodi, odio dolorem!</p>
+            </div>
+            <div class="col-3">
+                <h3>Producto 4</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Veritatis et nihil quos, ducimus delectus, provident repellat error recusandae ullam esse quasi sequi pariatur minima voluptatibus quibusdam optio. Commodi, odio dolorem!</p>
+            </div>
+        </div>
+
+        <!-- ROW 4 -->
+         <div class="row naranja">
+            <div class="col-12">
+                <h2>PRINCIPALES SERVICIOS</h2>
+            </div>
+            <div class="col-6">
+                <h3>Servicio 1</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt vitae ipsam sunt eaque. Similique doloremque, cum nulla eum magni atque esse vero. Laudantium reprehenderit eum perferendis maiores dolores non nihil.</p>
+            </div>
+            <div class="col-6">
+                <h3>Servicio 2</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt vitae ipsam sunt eaque. Similique doloremque, cum nulla eum magni atque esse vero. Laudantium reprehenderit eum perferendis maiores dolores non nihil.</p>
+            </div>
+         </div>
+    </main>
+    <footer>
+        <div class="row celeste">
+            <div class="col-12">
+                <h2>FOOTER</h2>
+            </div>
+        </div>
+    </footer>
+    <script src="./js/bootstrap.bundle.js"></script>
+</body>
+</html>
